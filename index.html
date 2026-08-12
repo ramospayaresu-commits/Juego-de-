@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- CÓDIGO OBLIGATORIO PARA CELULARES: ajusta el tamaño a la pantalla -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Atrapa las Estrellas</title>
+    <!-- Enlazamos estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>⭐ Atrapa las Estrellas</h1>
+
+        <!-- Marcadores: puntuación y vidas -->
+        <div class="marcadores">
+            <p id="puntuacion">Puntos: 0</p>
+            <p id="vidas">❤️❤️❤️</p>
+        </div>
+
+        <!-- Lienzo del juego (tamaño adaptable a la pantalla) -->
+        <canvas id="lienzo"></canvas>
+
+        <!-- Botón de reinicio GRANDE para tocar fácil en celular -->
+        <button id="botonReiniciar">🔄 Reiniciar Juego</button>
+        <p class="instrucciones">Toca/desliza el dedo en la pantalla para mover la barra</p>
+    </div>
+
+    <!-- Enlazamos lógica al final -->
+    <script src="script.js"></script>
+</body>
+</html>

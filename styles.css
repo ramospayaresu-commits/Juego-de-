@@ -1,0 +1,81 @@
+/* Quitamos márgenes por defecto y evitamos desbordes en celular */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Evitamos que el navegador seleccione texto al tocar rápido */
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    background: linear-gradient(180deg, #0f0c29, #302b63, #24243e);
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.contenedor {
+    text-align: center;
+    width: 100%;
+    max-width: 500px; /* No se hace demasiado grande en pantallas grandes */
+}
+
+h1 {
+    color: #ffd700;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+/* Marcadores en fila, separados */
+.marcadores {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    padding: 0 5px;
+}
+
+/* Lienzo 100% adaptable, mantiene forma cuadrada */
+#lienzo {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Siempre cuadrado, sin importar la pantalla */
+    background: rgba(0, 0, 0, 0.4);
+    border: 3px solid #ffd700;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+    /* Importante: bloquea gestos del navegador (zoom, desplazar página) al jugar */
+    touch-action: none;
+}
+
+/* Botón GRANDE para tocar fácil en celular (mínimo 48px de alto) */
+#botonReiniciar {
+    margin-top: 15px;
+    padding: 14px 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    background: #ffd700;
+    color: #24243e;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    min-height: 50px;
+    transition: transform 0.1s;
+}
+
+/* Efecto al tocar el botón en celular */
+#botonReiniciar:active {
+    transform: scale(0.95);
+}
+
+.instrucciones {
+    margin-top: 12px;
+    color: #c0c0c0;
+    font-size: 0.9rem;
+}
